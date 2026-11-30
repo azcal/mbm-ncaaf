@@ -745,7 +745,7 @@ date,game_id,season,week,away,home,pick,pick_team,pick_side,pick_claim,pick_prob
 2026-12-04,401869533,2026,14,Texas Tech,Utah,Utah -2.5,Utah,home,covers,0.5698,-2.5,0.0,-2.5,1,1,-4.0,-4,59.5,0.6111,False,,,
 2026-12-04,401869535,2026,14,Jacksonville State,Liberty,Jacksonville State +13.5,Jacksonville State,away,covers,0.5181,13.5,0.0,-13.5,1,1,-12.0,+12,54.0,0.7952,False,,,
 2026-12-04,401869542,2026,14,San Diego State,Boise State,San Diego State +16.5,San Diego State,away,covers,0.5317,16.5,0.0,-16.5,1,1,-14.5,+14.5,59.0,0.8446,False,,,
-2026-12-04,401869546,2026,14,Louisiana Tech,Georgia Southern,Georgia Southern -3.5,Georgia Southern,home,covers,0.6233,-3.5,0.0,-3.5,1,1,-8.0,-8,53.5,0.7299,False,,,
+2026-12-04,401869546,2026,14,Louisiana Tech,Georgia Southern,Georgia Southern -3,Georgia Southern,home,covers,0.6679,-3.0,0.0668,-3.0,1,1,-8.0,-8,53.5,0.7299,False,,,
 2026-12-05,401858318,2026,14,Wake Forest,Miami,Wake Forest +3,Wake Forest,away,covers,0.6156,3.0,0.0634,-3.0,1,1,1.5,-1.5,57.5,0.4634,False,,,
 2026-12-05,401869532,2026,14,North Texas,UTSA,North Texas +7.5,North Texas,away,covers,0.5979,7.5,0.0,-7.5,1,1,-4.5,+4.5,66.5,0.646,False,,,
 2026-12-05,401869534,2026,14,Indiana,UCLA,UCLA +14,UCLA,home,covers,0.5708,14.0,0.0354,14.0,1,1,12.0,+12,45.0,0.2202,False,,,

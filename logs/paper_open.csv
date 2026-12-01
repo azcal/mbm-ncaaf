@@ -669,70 +669,79 @@ snap_date,date,week,season,game_id,away,home,pick_team,pick_side,pick_line,pick_
 2026-11-17,2026-11-21,12,2026,401856870,Oklahoma State,Arizona State,Arizona State,home,3.0,0.5816,covers,3.0,7.0,0,push,0.0,2026-11-24
 2026-11-17,2026-11-21,12,2026,401860919,Utah State,Oregon State,Oregon State,home,-9.5,0.6896,covers,-9.5,8.0,0,loss,-1.0,2026-11-24
 2026-11-17,2026-11-21,12,2026,401864541,Hawai'i,Nevada,Hawai'i,away,4.0,0.5777,covers,-4.0,1.0,0,loss,-1.0,2026-11-24
-2026-11-24,2026-11-24,13,2026,401866470,Kent State,Eastern Michigan,Eastern Michigan,home,-5.5,0.5773,covers,-5.5,7.0,0,,,
-2026-11-24,2026-11-24,13,2026,401866471,Miami (OH),Western Michigan,Miami (OH),away,6.5,0.5004,covers,-6.5,9.0,0,,,
-2026-11-24,2026-11-26,13,2026,401856879,TCU,Texas Tech,TCU,away,13.5,0.5344,covers,-13.5,7.0,0,,,
-2026-11-24,2026-11-27,13,2026,401856762,Mississippi State,Ole Miss,Ole Miss,home,-19.0,0.5071,covers,-19.0,3.0,0,,,
-2026-11-24,2026-11-27,13,2026,401858536,Nebraska,Iowa,Iowa,home,-4.5,0.6118,covers,-4.5,5.0,0,,,
-2026-11-24,2026-11-27,13,2026,401862840,Tulsa,UTSA,UTSA,home,-1.0,0.5779,covers,-1.0,4.0,0,,,
-2026-11-24,2026-11-27,13,2026,401866472,Buffalo,Akron,Buffalo,away,-7.5,0.5489,covers,7.5,8.0,0,,,
-2026-11-24,2026-11-27,13,2026,401866473,Toledo,Ohio,Ohio,home,3.0,0.5469,covers,3.0,8.0,0,,,
-2026-11-24,2026-11-27,13,2026,401869930,App State,South Alabama,South Alabama,home,-3.5,0.5516,covers,-3.5,1.0,0,,,
-2026-11-24,2026-11-27,13,2026,401856759,Florida,Florida State,Florida State,home,6.0,0.6421,covers,6.0,5.0,0,,,
-2026-11-24,2026-11-27,13,2026,401862838,Temple,Memphis,Memphis,home,-17.5,0.557,covers,-17.5,5.0,0,,,
-2026-11-24,2026-11-27,13,2026,401864546,Air Force,New Mexico,Air Force,away,6.5,0.556,covers,-6.5,8.0,0,,,
-2026-11-24,2026-11-27,13,2026,401856756,Texas,Texas A&M,Texas,away,-11.0,0.5075,covers,11.0,6.0,0,,,
-2026-11-24,2026-11-27,13,2026,401858544,Minnesota,Wisconsin,Minnesota,away,7.5,0.52,covers,-7.5,6.0,0,,,
-2026-11-24,2026-11-27,13,2026,401856880,West Virginia,Utah,West Virginia,away,22.5,0.5228,covers,-22.5,3.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856761,Louisville,Kentucky,Louisville,away,-3.0,0.628,covers,3.0,5.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858311,Boston College,Miami,Boston College,away,25.5,0.5506,covers,-25.5,4.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858313,NC State,North Carolina,NC State,away,5.5,0.5397,covers,-5.5,9.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858314,Notre Dame,Syracuse,Syracuse,home,25.5,0.554,covers,25.5,5.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858540,Michigan,Ohio State,Ohio State,home,-10.0,0.5893,covers,-10.0,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401861969,UConn,Wyoming,Wyoming,home,3.0,0.558,covers,3.0,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401862842,Navy,Charlotte,Charlotte,home,17.0,0.5309,covers,17.0,5.0,0,,,
-2026-11-24,2026-11-28,13,2026,401866474,Central Michigan,Ball State,Central Michigan,away,-4.0,0.5329,covers,4.0,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401869954,Louisiana Tech,Georgia Southern,Louisiana Tech,away,2.5,0.5506,covers,-2.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858537,Illinois,Northwestern,Northwestern,home,-3.0,0.5843,covers,-3.0,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856758,LSU,Arkansas,Arkansas,home,14.5,0.6261,covers,14.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401862837,Florida Atlantic,East Carolina,East Carolina,home,-1.0,0.5398,covers,-1.0,3.0,0,,,
-2026-11-24,2026-11-28,13,2026,401870804,Kennesaw State,Western Kentucky,Western Kentucky,home,3.5,0.5792,covers,3.5,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401871102,Marshall,UL Monroe,Marshall,away,-5.0,0.509,covers,5.0,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401871103,Southern Miss,Old Dominion,Old Dominion,home,-5.5,0.5173,covers,-5.5,1.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856875,UCF,Colorado,UCF,away,2.0,0.6152,covers,-2.0,4.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856878,Kansas State,Iowa State,Iowa State,home,-3.5,0.5508,covers,-3.5,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401862841,Army,Rice,Army,away,-6.0,0.5601,covers,6.0,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401869947,Coastal Carolina,James Madison,James Madison,home,-16.5,0.5645,covers,-16.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401869959,Louisiana,Georgia State,Georgia State,home,5.5,0.5629,covers,5.5,1.0,0,,,
-2026-11-24,2026-11-28,13,2026,401871063,Liberty,Missouri State,Missouri State,home,16.0,0.567,covers,16.0,5.0,0,,,
-2026-11-24,2026-11-28,13,2026,401871082,Sam Houston,Florida International,Sam Houston,away,11.5,0.5432,covers,-11.5,1.0,0,,,
-2026-11-24,2026-11-28,13,2026,401871083,New Mexico State,Middle Tennessee,Middle Tennessee,home,-3.0,0.592,covers,-3.0,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856764,South Carolina,Clemson,Clemson,home,5.5,0.7039,covers,5.5,9.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858317,Virginia,Virginia Tech,Virginia,away,3.0,0.619,covers,-3.0,5.0,0,,,
-2026-11-24,2026-11-28,13,2026,401869939,Troy,Arkansas State,Arkansas State,home,-3.5,0.5073,covers,-3.5,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856760,Georgia Tech,Georgia,Georgia Tech,away,35.5,0.6389,covers,-35.5,4.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856876,Cincinnati,BYU,Cincinnati,away,15.5,0.5488,covers,-15.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858312,Duke,Wake Forest,Wake Forest,home,-14.5,0.5008,covers,-14.5,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858316,SMU,Stanford,Stanford,home,7.5,0.6026,covers,7.5,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858539,Penn State,Maryland,Penn State,away,-7.0,0.5511,covers,7.0,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858543,USC,UCLA,UCLA,home,7.0,0.7718,covers,7.0,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401862839,Tulane,South Florida,Tulane,away,6.5,0.5042,covers,-6.5,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401864550,UTEP,Northern Illinois,Northern Illinois,home,-4.0,0.5755,covers,-4.0,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401866475,Massachusetts,Bowling Green,Bowling Green,home,-3.0,0.5868,covers,-3.0,1.0,0,,,
-2026-11-24,2026-11-28,13,2026,401871062,Jacksonville State,Delaware,Jacksonville State,away,2.5,0.5015,covers,-2.5,9.0,0,,,
-2026-11-24,2026-11-28,13,2026,401862843,UAB,North Texas,North Texas,home,-3.5,0.6616,covers,-3.5,9.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856763,Oklahoma,Missouri,Missouri,home,-2.0,0.5164,covers,-2.0,4.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858542,Michigan State,Rutgers,Rutgers,home,3.5,0.6334,covers,3.5,9.0,0,,,
-2026-11-24,2026-11-28,13,2026,401860926,Boise State,Colorado State,Boise State,away,-21.0,0.5165,covers,21.0,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856877,Kansas,Oklahoma State,Kansas,away,6.5,0.5468,covers,-6.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401860929,San Diego State,Washington State,Washington State,home,-2.5,0.722,covers,-2.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856765,Tennessee,Vanderbilt,Vanderbilt,home,13.5,0.5143,covers,13.5,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858538,Purdue,Indiana,Indiana,home,-22.5,0.6029,covers,-22.5,4.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856757,Auburn,Alabama,Auburn,away,16.0,0.6206,covers,-16.0,5.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858315,Pittsburgh,California,California,home,9.5,0.5071,covers,9.5,9.0,0,,,
-2026-11-24,2026-11-28,13,2026,401858541,Washington,Oregon,Washington,away,14.0,0.5794,covers,-14.0,7.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856873,Arizona State,Arizona,Arizona,home,-8.5,0.5595,covers,-8.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401864548,Nevada,UNLV,UNLV,home,-5.5,0.569,covers,-5.5,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401856874,Baylor,Houston,Baylor,away,5.5,0.53,covers,-5.5,6.0,0,,,
-2026-11-24,2026-11-28,13,2026,401860928,Texas State,Utah State,Texas State,away,-7.0,0.5881,covers,7.0,8.0,0,,,
-2026-11-24,2026-11-28,13,2026,401860927,Oregon State,Fresno State,Oregon State,away,3.0,0.641,covers,-3.0,8.0,0,,,
+2026-11-24,2026-11-24,13,2026,401866470,Kent State,Eastern Michigan,Eastern Michigan,home,-5.5,0.5773,covers,-5.5,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-24,13,2026,401866471,Miami (OH),Western Michigan,Miami (OH),away,6.5,0.5004,covers,-6.5,9.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-26,13,2026,401856879,TCU,Texas Tech,TCU,away,13.5,0.5344,covers,-13.5,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401856762,Mississippi State,Ole Miss,Ole Miss,home,-19.0,0.5071,covers,-19.0,3.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-27,13,2026,401858536,Nebraska,Iowa,Iowa,home,-4.5,0.6118,covers,-4.5,5.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-27,13,2026,401862840,Tulsa,UTSA,UTSA,home,-1.0,0.5779,covers,-1.0,4.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-27,13,2026,401866472,Buffalo,Akron,Buffalo,away,-7.5,0.5489,covers,7.5,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-27,13,2026,401866473,Toledo,Ohio,Ohio,home,3.0,0.5469,covers,3.0,8.0,0,push,0.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401869930,App State,South Alabama,South Alabama,home,-3.5,0.5516,covers,-3.5,1.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-27,13,2026,401856759,Florida,Florida State,Florida State,home,6.0,0.6421,covers,6.0,5.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401862838,Temple,Memphis,Memphis,home,-17.5,0.557,covers,-17.5,5.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401864546,Air Force,New Mexico,Air Force,away,6.5,0.556,covers,-6.5,8.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401856756,Texas,Texas A&M,Texas,away,-11.0,0.5075,covers,11.0,6.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401858544,Minnesota,Wisconsin,Minnesota,away,7.5,0.52,covers,-7.5,6.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-27,13,2026,401856880,West Virginia,Utah,West Virginia,away,22.5,0.5228,covers,-22.5,3.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856761,Louisville,Kentucky,Louisville,away,-3.0,0.628,covers,3.0,5.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858311,Boston College,Miami,Boston College,away,25.5,0.5506,covers,-25.5,4.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858313,NC State,North Carolina,NC State,away,5.5,0.5397,covers,-5.5,9.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858314,Notre Dame,Syracuse,Syracuse,home,25.5,0.554,covers,25.5,5.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858540,Michigan,Ohio State,Ohio State,home,-10.0,0.5893,covers,-10.0,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401861969,UConn,Wyoming,Wyoming,home,3.0,0.558,covers,3.0,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401862842,Navy,Charlotte,Charlotte,home,17.0,0.5309,covers,17.0,5.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401866474,Central Michigan,Ball State,Central Michigan,away,-4.0,0.5329,covers,4.0,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401869954,Louisiana Tech,Georgia Southern,Louisiana Tech,away,2.5,0.5506,covers,-2.5,6.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858537,Illinois,Northwestern,Northwestern,home,-3.0,0.5843,covers,-3.0,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856758,LSU,Arkansas,Arkansas,home,14.5,0.6261,covers,14.5,6.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401862837,Florida Atlantic,East Carolina,East Carolina,home,-1.0,0.5398,covers,-1.0,3.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401870804,Kennesaw State,Western Kentucky,Western Kentucky,home,3.5,0.5792,covers,3.5,8.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401871102,Marshall,UL Monroe,Marshall,away,-5.0,0.509,covers,5.0,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401871103,Southern Miss,Old Dominion,Old Dominion,home,-5.5,0.5173,covers,-5.5,1.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856875,UCF,Colorado,UCF,away,2.0,0.6152,covers,-2.0,4.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856878,Kansas State,Iowa State,Iowa State,home,-3.5,0.5508,covers,-3.5,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401862841,Army,Rice,Army,away,-6.0,0.5601,covers,6.0,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401869947,Coastal Carolina,James Madison,James Madison,home,-16.5,0.5645,covers,-16.5,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401869959,Louisiana,Georgia State,Georgia State,home,5.5,0.5629,covers,5.5,1.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401871063,Liberty,Missouri State,Missouri State,home,16.0,0.567,covers,16.0,5.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401871082,Sam Houston,Florida International,Sam Houston,away,11.5,0.5432,covers,-11.5,1.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401871083,New Mexico State,Middle Tennessee,Middle Tennessee,home,-3.0,0.592,covers,-3.0,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856764,South Carolina,Clemson,Clemson,home,5.5,0.7039,covers,5.5,9.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858317,Virginia,Virginia Tech,Virginia,away,3.0,0.619,covers,-3.0,5.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401869939,Troy,Arkansas State,Arkansas State,home,-3.5,0.5073,covers,-3.5,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856760,Georgia Tech,Georgia,Georgia Tech,away,35.5,0.6389,covers,-35.5,4.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856876,Cincinnati,BYU,Cincinnati,away,15.5,0.5488,covers,-15.5,6.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858312,Duke,Wake Forest,Wake Forest,home,-14.5,0.5008,covers,-14.5,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858316,SMU,Stanford,Stanford,home,7.5,0.6026,covers,7.5,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858539,Penn State,Maryland,Penn State,away,-7.0,0.5511,covers,7.0,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858543,USC,UCLA,UCLA,home,7.0,0.7718,covers,7.0,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401862839,Tulane,South Florida,Tulane,away,6.5,0.5042,covers,-6.5,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401864550,UTEP,Northern Illinois,Northern Illinois,home,-4.0,0.5755,covers,-4.0,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401866475,Massachusetts,Bowling Green,Bowling Green,home,-3.0,0.5868,covers,-3.0,1.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401871062,Jacksonville State,Delaware,Jacksonville State,away,2.5,0.5015,covers,-2.5,9.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401862843,UAB,North Texas,North Texas,home,-3.5,0.6616,covers,-3.5,9.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856763,Oklahoma,Missouri,Missouri,home,-2.0,0.5164,covers,-2.0,4.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858542,Michigan State,Rutgers,Rutgers,home,3.5,0.6334,covers,3.5,9.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401860926,Boise State,Colorado State,Boise State,away,-21.0,0.5165,covers,21.0,7.0,0,push,0.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856877,Kansas,Oklahoma State,Kansas,away,6.5,0.5468,covers,-6.5,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401860929,San Diego State,Washington State,Washington State,home,-2.5,0.722,covers,-2.5,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856765,Tennessee,Vanderbilt,Vanderbilt,home,13.5,0.5143,covers,13.5,7.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858538,Purdue,Indiana,Indiana,home,-22.5,0.6029,covers,-22.5,4.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856757,Auburn,Alabama,Auburn,away,16.0,0.6206,covers,-16.0,5.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858315,Pittsburgh,California,California,home,9.5,0.5071,covers,9.5,9.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401858541,Washington,Oregon,Washington,away,14.0,0.5794,covers,-14.0,7.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856873,Arizona State,Arizona,Arizona,home,-8.5,0.5595,covers,-8.5,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401864548,Nevada,UNLV,UNLV,home,-5.5,0.569,covers,-5.5,8.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401856874,Baylor,Houston,Baylor,away,5.5,0.53,covers,-5.5,6.0,0,win,0.909,2026-12-01
+2026-11-24,2026-11-28,13,2026,401860928,Texas State,Utah State,Texas State,away,-7.0,0.5881,covers,7.0,8.0,0,loss,-1.0,2026-12-01
+2026-11-24,2026-11-28,13,2026,401860927,Oregon State,Fresno State,Oregon State,away,3.0,0.641,covers,-3.0,8.0,0,win,0.909,2026-12-01
+2026-12-01,2026-12-04,14,2026,401869535,Jacksonville State,Liberty,Jacksonville State,away,13.5,0.5181,covers,-13.5,6.0,0,,,
+2026-12-01,2026-12-04,14,2026,401869546,Louisiana Tech,Georgia Southern,Georgia Southern,home,-2.5,0.6901,covers,-2.5,5.0,0,,,
+2026-12-01,2026-12-04,14,2026,401869533,Texas Tech,Utah,Utah,home,-2.5,0.5698,covers,-2.5,7.0,0,,,
+2026-12-01,2026-12-04,14,2026,401869542,San Diego State,Boise State,San Diego State,away,17.0,0.5511,covers,-17.0,5.0,0,,,
+2026-12-01,2026-12-05,14,2026,401858318,Wake Forest,Miami,Wake Forest,away,3.5,0.6399,covers,-3.5,8.0,0,,,
+2026-12-01,2026-12-05,14,2026,401869536,Toledo,Buffalo,Buffalo,home,7.5,0.6181,covers,7.5,7.0,0,,,
+2026-12-01,2026-12-05,14,2026,401869545,Texas,Georgia,Georgia,home,-9.5,0.5291,covers,-9.5,7.0,0,,,
+2026-12-01,2026-12-05,14,2026,401869532,North Texas,UTSA,North Texas,away,7.5,0.5979,covers,-7.5,7.0,0,,,
+2026-12-01,2026-12-05,14,2026,401869534,Indiana,UCLA,UCLA,home,14.0,0.5708,covers,14.0,1.0,0,,,

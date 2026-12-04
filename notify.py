@@ -80,6 +80,28 @@ def _flatten(lines):
     return [ln.rstrip() for raw in lines for ln in str(raw).split("\n")]
 
 
+import datetime as _dtm
+
+# Every matchup title on Discord says which day the game is on (2026-12-04). The date at the
+# start of a board row is not shown in the embed, so without this a Saturday game and a
+# Tuesday game looked the same. The weekday comes from that date and is added here, in the
+# one place every board passes through, unless the runner already put a day in the title
+# (NBA, NHL and NFL tag theirs, and soccer and CS2 tag theirs in local time because their
+# row dates are UTC).
+_DAY_TAG = re.compile(r"\((Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b[^)]*\)"
+                      r"|\b(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b"
+                      r"|\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Z][a-z]{2} \d")
+
+
+def _with_day(date_s, title):
+    title = title.strip()
+    if _DAY_TAG.search(title):
+        return title
+    try:
+        return f"{title} ({_dtm.date.fromisoformat(date_s.strip()):%a})"
+    except (ValueError, AttributeError):
+        return title
+
 def _render(lines):
     out, prev_blank = [], True
     for ln in _flatten(lines):
@@ -91,10 +113,10 @@ def _render(lines):
         prev_blank = False
         m = BOARD.match(ln)
         if m:
-            _, game, pick, price = m.groups()
+            d_, game, pick, price = m.groups()
             if out and out[-1] != "":
                 out.append("")
-            out.append(f"**{game.strip()}**")
+            out.append(f"**{_with_day(d_, game)}**")
             sides = [x.strip() for x in pick.split(" / ")] if " / " in pick else [pick.strip()]
             for j, side in enumerate(sides):
                 lead = "Back" if j == 0 else "Or"
@@ -102,10 +124,10 @@ def _render(lines):
             continue
         m = FORECAST.match(ln)
         if m:
-            _, game, pick, verb, pct = m.groups()
+            d_, game, pick, verb, pct = m.groups()
             if out and out[-1] != "":
                 out.append("")
-            out.append(f"**{game.strip()}**")
+            out.append(f"**{_with_day(d_, game)}**")
             # Branch on the verb, not on any extra field. "cover" is a rule pick and stands
             # alone; "win" is the model's own line and says so.
             if verb == "cover":
@@ -117,7 +139,7 @@ def _render(lines):
         if m:
             if out and out[-1] != "":
                 out.append("")
-            out.append(f"**{m.group(2).strip()}**")
+            out.append(f"**{_with_day(m.group(1), m.group(2))}**")
             continue
         m = ROW.match(ln)
         if m:

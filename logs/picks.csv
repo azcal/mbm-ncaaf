@@ -743,11 +743,11 @@ date,game_id,season,week,away,home,pick,pick_team,pick_side,pick_claim,pick_prob
 2026-11-28,401871102,2026,13,Marshall,UL Monroe,UL Monroe +6.5,UL Monroe,home,covers,0.5225,6.5,0.0,6.5,1,1,6.5,+6.5,53.0,0.3471,False,-10.0,loss,no cover
 2026-11-28,401871103,2026,13,Southern Miss,Old Dominion,Old Dominion -5.5,Old Dominion,home,covers,0.5173,-5.5,0.0,-5.5,1,1,-6.0,-6,55.0,0.6769,False,-17.0,loss,no cover
 2026-12-04,401869533,2026,14,Texas Tech,Utah,Utah -1.5,Utah,home,covers,0.5893,-1.5,0.0,-1.5,4,8,-4.0,-4,59.5,0.6111,False,,,
-2026-12-04,401869535,2026,14,Jacksonville State,Liberty,Jacksonville State +13.5,Jacksonville State,away,covers,0.5181,13.5,0.0,-13.5,5,9,-12.0,+12,54.0,0.7952,False,,,
+2026-12-04,401869535,2026,14,Jacksonville State,Liberty,Jacksonville State +13.5,Jacksonville State,away,covers,0.5181,13.5,0.0,-13.5,5,9,-12.0,+12,54.0,0.7952,False,-3.0,win,cover
 2026-12-04,401869542,2026,14,San Diego State,Boise State,San Diego State +17.5,San Diego State,away,covers,0.5668,17.5,0.0,-17.5,7,9,-14.5,+14.5,59.0,0.8446,False,,,
-2026-12-04,401869546,2026,14,Louisiana Tech,Georgia Southern,Georgia Southern -3.5,Georgia Southern,home,covers,0.6233,-3.5,0.0,-3.5,6,9,-8.0,-8,53.5,0.7299,False,,,
+2026-12-04,401869546,2026,14,Louisiana Tech,Georgia Southern,Georgia Southern -3.5,Georgia Southern,home,covers,0.6233,-3.5,0.0,-3.5,6,9,-8.0,-8,53.5,0.7299,False,24.0,win,cover
 2026-12-05,401858318,2026,14,Wake Forest,Miami,Wake Forest +3,Wake Forest,away,covers,0.6156,3.0,0.0634,-3.0,7,9,1.5,-1.5,57.5,0.4634,False,,,
 2026-12-05,401869532,2026,14,North Texas,UTSA,UTSA -4.5,UTSA,home,covers,0.5048,-4.5,0.0,-4.5,7,9,-4.5,-4.5,66.5,0.646,False,,,
 2026-12-05,401869534,2026,14,UCLA,Indiana,Indiana -14,Indiana,home,covers,0.5148,-14.0,0.0348,-14.0,7,9,-14.0,-14,45.0,0.8226,False,,,
-2026-12-05,401869536,2026,14,Toledo,Buffalo,Buffalo +7.5,Buffalo,home,covers,0.6181,7.5,0.0,7.5,7,9,4.5,+4.5,48.5,0.3861,False,,,
+2026-12-05,401869536,2026,14,Toledo,Buffalo,Buffalo +7.5,Buffalo,home,covers,0.6181,7.5,0.0,7.5,8,9,4.5,+4.5,48.5,0.3861,False,,,
 2026-12-05,401869545,2026,14,Texas,Georgia,Georgia -8.5,Georgia,home,covers,0.5386,-8.5,0.0,-8.5,4,9,-11.0,-11,48.0,0.7603,False,,,

@@ -736,12 +736,13 @@ snap_date,date,week,season,game_id,away,home,pick_team,pick_side,pick_line,pick_
 2026-11-24,2026-11-28,13,2026,401856874,Baylor,Houston,Baylor,away,5.5,0.53,covers,-5.5,6.0,0,win,0.909,2026-12-01
 2026-11-24,2026-11-28,13,2026,401860928,Texas State,Utah State,Texas State,away,-7.0,0.5881,covers,7.0,8.0,0,loss,-1.0,2026-12-01
 2026-11-24,2026-11-28,13,2026,401860927,Oregon State,Fresno State,Oregon State,away,3.0,0.641,covers,-3.0,8.0,0,win,0.909,2026-12-01
-2026-12-01,2026-12-04,14,2026,401869535,Jacksonville State,Liberty,Jacksonville State,away,13.5,0.5181,covers,-13.5,6.0,0,,,
-2026-12-01,2026-12-04,14,2026,401869546,Louisiana Tech,Georgia Southern,Georgia Southern,home,-2.5,0.6901,covers,-2.5,5.0,0,,,
-2026-12-01,2026-12-04,14,2026,401869533,Texas Tech,Utah,Utah,home,-2.5,0.5698,covers,-2.5,7.0,0,,,
-2026-12-01,2026-12-04,14,2026,401869542,San Diego State,Boise State,San Diego State,away,17.0,0.5511,covers,-17.0,5.0,0,,,
-2026-12-01,2026-12-05,14,2026,401858318,Wake Forest,Miami,Wake Forest,away,3.5,0.6399,covers,-3.5,8.0,0,,,
-2026-12-01,2026-12-05,14,2026,401869536,Toledo,Buffalo,Buffalo,home,7.5,0.6181,covers,7.5,7.0,0,,,
-2026-12-01,2026-12-05,14,2026,401869545,Texas,Georgia,Georgia,home,-9.5,0.5291,covers,-9.5,7.0,0,,,
-2026-12-01,2026-12-05,14,2026,401869532,North Texas,UTSA,North Texas,away,7.5,0.5979,covers,-7.5,7.0,0,,,
-2026-12-01,2026-12-05,14,2026,401869534,Indiana,UCLA,UCLA,home,14.0,0.5708,covers,14.0,1.0,0,,,
+2026-12-01,2026-12-04,14,2026,401869535,Jacksonville State,Liberty,Jacksonville State,away,13.5,0.5181,covers,-13.5,6.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-04,14,2026,401869546,Louisiana Tech,Georgia Southern,Georgia Southern,home,-2.5,0.6901,covers,-2.5,5.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-04,14,2026,401869533,Texas Tech,Utah,Utah,home,-2.5,0.5698,covers,-2.5,7.0,0,loss,-1.0,2026-12-08
+2026-12-01,2026-12-04,14,2026,401869542,San Diego State,Boise State,San Diego State,away,17.0,0.5511,covers,-17.0,5.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-05,14,2026,401858318,Wake Forest,Miami,Wake Forest,away,3.5,0.6399,covers,-3.5,8.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-05,14,2026,401869536,Toledo,Buffalo,Buffalo,home,7.5,0.6181,covers,7.5,7.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-05,14,2026,401869545,Texas,Georgia,Georgia,home,-9.5,0.5291,covers,-9.5,7.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-05,14,2026,401869532,North Texas,UTSA,North Texas,away,7.5,0.5979,covers,-7.5,7.0,0,win,0.909,2026-12-08
+2026-12-01,2026-12-05,14,2026,401869534,Indiana,UCLA,UCLA,home,14.0,0.5708,covers,14.0,1.0,0,win,0.909,2026-12-08
+2026-12-08,2026-12-12,15,2026,401862844,Navy,Army,Army,home,2.5,0.5997,covers,2.5,4.0,0,,,

@@ -751,4 +751,4 @@ date,game_id,season,week,away,home,pick,pick_team,pick_side,pick_claim,pick_prob
 2026-12-05,401869534,2026,14,UCLA,Indiana,Indiana -14,Indiana,home,covers,0.5148,-14.0,0.0348,-14.0,6,9,-14.0,-14,45.0,0.8226,False,10.0,loss,no cover
 2026-12-05,401869536,2026,14,Toledo,Buffalo,Buffalo +7.5,Buffalo,home,covers,0.6181,7.5,0.0,7.5,8,9,4.5,+4.5,48.5,0.3861,False,-1.0,win,cover
 2026-12-05,401869545,2026,14,Texas,Georgia,Georgia -8.5,Georgia,home,covers,0.5386,-8.5,0.0,-8.5,4,9,-11.0,-11,48.0,0.7603,False,17.0,win,cover
-2026-12-12,401862844,2026,15,Navy,Army,Army -1,Army,home,covers,0.5411,-1.0,0.0225,-1.0,7,9,-2.0,-2,51.0,0.5514,False,,,
+2026-12-12,401862844,2026,15,Navy,Army,Army +2.5,Army,home,covers,0.5997,2.5,0.0,2.5,4,9,-2.0,-2,51.0,0.5514,False,,,

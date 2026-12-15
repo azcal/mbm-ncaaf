@@ -745,4 +745,15 @@ snap_date,date,week,season,game_id,away,home,pick_team,pick_side,pick_line,pick_
 2026-12-01,2026-12-05,14,2026,401869545,Texas,Georgia,Georgia,home,-9.5,0.5291,covers,-9.5,7.0,0,win,0.909,2026-12-08
 2026-12-01,2026-12-05,14,2026,401869532,North Texas,UTSA,North Texas,away,7.5,0.5979,covers,-7.5,7.0,0,win,0.909,2026-12-08
 2026-12-01,2026-12-05,14,2026,401869534,Indiana,UCLA,UCLA,home,14.0,0.5708,covers,14.0,1.0,0,win,0.909,2026-12-08
-2026-12-08,2026-12-12,15,2026,401862844,Navy,Army,Army,home,2.5,0.5997,covers,2.5,4.0,0,,,
+2026-12-08,2026-12-12,15,2026,401862844,Navy,Army,Army,home,2.5,0.5997,covers,2.5,4.0,0,win,0.909,2026-12-15
+2026-12-15,2026-12-15,1,2026,401874403,Kennesaw State,Tulsa,Tulsa,home,-3.5,0.5688,covers,-3.5,6.0,0,,,
+2026-12-15,2026-12-15,1,2026,401874404,Buffalo,North Texas,Buffalo,away,12.5,0.6565,covers,-12.5,6.0,0,,,
+2026-12-15,2026-12-16,1,2026,401932016,South Alabama,Fresno State,South Alabama,away,4.5,0.5121,covers,-4.5,1.0,0,,,
+2026-12-15,2026-12-18,1,2026,401874405,UConn,Florida Atlantic,Florida Atlantic,home,2.5,0.6714,covers,2.5,7.0,0,,,
+2026-12-15,2026-12-18,1,2026,401874406,Cincinnati,Alabama,Alabama,home,-14.0,0.6308,covers,-14.0,6.0,0,,,
+2026-12-15,2026-12-18,1,2026,401874295,Indiana,BYU,Indiana,away,-0.0,0.504,covers,0.0,3.0,0,,,
+2026-12-15,2026-12-19,1,2026,401874296,Iowa,Tennessee,Iowa,away,4.5,0.5876,covers,-4.5,6.0,0,,,
+2026-12-15,2026-12-19,1,2026,401874297,Boise State,Texas,Texas,home,-18.5,0.6001,covers,-18.5,6.0,0,,,
+2026-12-15,2026-12-19,1,2026,401874298,Texas Tech,Miami,Texas Tech,away,7.0,0.5187,covers,-7.0,7.0,0,,,
+2026-12-15,2026-12-21,1,2026,401874407,App State,Middle Tennessee,Middle Tennessee,home,6.0,0.7269,covers,6.0,1.0,0,,,
+2026-12-15,2026-12-21,1,2026,401874408,Western Michigan,Texas State,Western Michigan,away,13.5,0.6775,covers,-13.5,7.0,0,,,

@@ -762,18 +762,20 @@ date,game_id,season,week,away,home,pick,pick_team,pick_side,pick_claim,pick_prob
 2026-12-19,401874297,2026,1,Boise State,Texas,Texas -18,Texas,home,covers,0.613,-18.0,0.0211,-18.0,4,8,-20.0,-20,55.0,0.8909,True,26.0,win,cover
 2026-12-19,401874298,2026,1,Texas Tech,Miami,Texas Tech +7.5,Texas Tech,away,covers,0.5471,7.5,0.0,-7.5,4,8,-6.5,+6.5,63.0,0.6792,True,2.0,win,cover
 2026-12-21,401874407,2026,1,App State,Middle Tennessee,Middle Tennessee +7,Middle Tennessee,home,covers,0.768,7.0,0.047,7.0,1,1,-2.5,-2.5,54.0,0.5789,True,-35.0,loss,no cover
-2026-12-21,401874408,2026,1,Western Michigan,Texas State,Western Michigan +13.5,Western Michigan,away,covers,0.6775,13.5,0.0,-13.5,6,8,-5.5,+5.5,59.0,0.6476,True,,,
-2026-12-22,401874409,2026,1,Delaware,Miami (OH),Miami (OH) +2.5,Miami (OH),home,covers,0.6964,2.5,0.0,2.5,5,8,-6.0,-6,53.5,0.6607,True,,,
+2026-12-21,401874408,2026,1,Western Michigan,Texas State,Western Michigan +13.5,Western Michigan,away,covers,0.6775,13.5,0.0,-13.5,6,8,-5.5,+5.5,59.0,0.6476,True,48.0,loss,no cover
+2026-12-22,401874409,2026,1,Delaware,Miami (OH),Miami (OH) +2.5,Miami (OH),home,covers,0.6964,2.5,0.0,2.5,4,8,-6.0,-6,53.5,0.6607,True,,,
 2026-12-22,401874410,2026,1,Toledo,Georgia Southern,Toledo +10.5,Toledo,away,covers,0.5336,10.5,0.0,-10.5,6,8,-10.0,+10,49.0,0.7426,True,,,
 2026-12-22,401874411,2026,1,Arizona State,Washington,Washington -9.5,Washington,home,covers,0.5152,-9.5,0.0,-9.5,7,8,-10.5,-10.5,49.5,0.762,True,,,
 2026-12-23,401874412,2026,1,Louisiana,Jacksonville State,Jacksonville State +3,Jacksonville State,home,covers,0.6186,3.0,0.0641,3.0,1,1,-1.0,-1,51.0,0.5384,True,,,
-2026-12-23,401874413,2026,1,UTSA,Air Force,UTSA +10,UTSA,away,covers,0.7695,10.0,0.0255,-10.0,5,8,0.5,-0.5,55.0,0.4659,True,,,
+2026-12-23,401874413,2026,1,UTSA,Air Force,UTSA +10,UTSA,away,covers,0.7695,10.0,0.0255,-10.0,6,8,0.5,-0.5,55.0,0.4659,True,,,
 2026-12-23,401874414,2026,1,Liberty,New Mexico,New Mexico +3.5,New Mexico,home,covers,0.6808,3.5,0.0,3.5,7,8,-3.0,-3,50.0,0.5795,True,,,
-2026-12-23,401915245,2026,1,Stanford,Oregon State,Oregon State -1.5,Oregon State,home,covers,0.6523,-1.5,0.0,-1.5,6,8,-7.0,-7,59.5,0.6707,True,,,
+2026-12-23,401915245,2026,1,Stanford,Oregon State,Oregon State -1,Oregon State,home,covers,0.6645,-1.0,0.0184,-1.0,4,8,-7.0,-7,59.5,0.6707,True,,,
 2026-12-24,401874415,2026,1,Wyoming,Tulane,Tulane +2,Tulane,home,covers,0.5374,2.0,0.0196,2.0,5,8,0.0,PK,42.5,0.5045,True,,,
 2026-12-24,401874416,2026,1,San Diego State,UNLV,UNLV -2.5,UNLV,home,covers,0.602,-2.5,0.0,-2.5,8,8,-5.0,-5,51.5,0.6432,True,,,
 2026-12-26,401874417,2026,1,Virginia,Northwestern,Northwestern -2.5,Northwestern,home,covers,0.5236,-2.5,0.0,-2.5,5,8,-2.5,-2.5,46.0,0.5631,True,,,
-2026-12-26,401874418,2026,1,James Madison,Pittsburgh,James Madison -4.5,James Madison,away,covers,0.5004,-4.5,0.0,4.5,6,8,5.0,-5,55.5,0.3394,True,,,
+2026-12-26,401874418,2026,1,James Madison,Pittsburgh,James Madison -4.5,James Madison,away,covers,0.5004,-4.5,0.0,4.5,7,8,5.0,-5,55.5,0.3394,True,,,
 2026-12-26,401874419,2026,1,Illinois,North Carolina,Illinois +6.5,Illinois,away,covers,0.5579,6.5,0.0,-6.5,8,8,-4.0,+4,47.0,0.6109,True,,,
-2026-12-26,401874420,2026,1,Marshall,Central Michigan,Central Michigan +3.5,Central Michigan,home,covers,0.6738,3.5,0.0,3.5,7,8,-2.5,-2.5,46.5,0.5691,True,,,
+2026-12-26,401874420,2026,1,Marshall,Central Michigan,Central Michigan +3.5,Central Michigan,home,covers,0.6738,3.5,0.0,3.5,8,8,-2.5,-2.5,46.5,0.5691,True,,,
 2026-12-26,401874422,2026,1,Minnesota,UCF,Minnesota +3,Minnesota,away,covers,0.5109,3.0,0.0645,-3.0,6,8,-2.5,+2.5,49.5,0.5617,True,,,
+2026-12-28,401874423,2026,1,Army,Virginia Tech,Virginia Tech -2,Virginia Tech,home,covers,0.5725,-2.0,0.0152,-2.0,3,8,-5.5,-5.5,50.5,0.5956,True,,,
+2026-12-28,401915453,2026,1,Duke,Arizona,Arizona -5,Arizona,home,covers,0.5666,-5.0,0.0169,-5.0,4,8,-8.0,-8,53.5,0.7048,True,,,

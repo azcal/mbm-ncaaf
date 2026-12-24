@@ -768,20 +768,20 @@ date,game_id,season,week,away,home,pick,pick_team,pick_side,pick_claim,pick_prob
 2026-12-22,401874411,2026,1,Arizona State,Washington,Washington -9.5,Washington,home,covers,0.5152,-9.5,0.0,-9.5,6,8,-10.5,-10.5,49.5,0.762,True,18.0,win,cover
 2026-12-23,401874412,2026,1,Louisiana,Jacksonville State,Jacksonville State +3,Jacksonville State,home,covers,0.6186,3.0,0.0641,3.0,1,1,-1.0,-1,51.0,0.5384,True,-6.0,loss,no cover
 2026-12-23,401874413,2026,1,UTSA,Air Force,UTSA +9.5,UTSA,away,covers,0.75,9.5,0.0,-9.5,5,8,0.5,-0.5,55.0,0.4659,True,24.0,loss,no cover
-2026-12-23,401874414,2026,1,Liberty,New Mexico,New Mexico +3,New Mexico,home,covers,0.6598,3.0,0.0618,3.0,5,8,-3.0,-3,50.0,0.5795,True,,,
-2026-12-23,401915245,2026,1,Stanford,Oregon State,Oregon State -1,Oregon State,home,covers,0.6645,-1.0,0.0184,-1.0,5,8,-7.0,-7,59.5,0.6707,True,,,
+2026-12-23,401874414,2026,1,Liberty,New Mexico,New Mexico +3,New Mexico,home,covers,0.6598,3.0,0.0618,3.0,5,8,-3.0,-3,50.0,0.5795,True,14.0,win,cover
+2026-12-23,401915245,2026,1,Stanford,Oregon State,Oregon State -1,Oregon State,home,covers,0.6645,-1.0,0.0184,-1.0,5,8,-7.0,-7,59.5,0.6707,True,-15.0,loss,no cover
 2026-12-24,401874415,2026,1,Wyoming,Tulane,Tulane +1.5,Tulane,home,covers,0.5268,1.5,0.0,1.5,6,8,0.0,PK,42.5,0.5045,True,,,
-2026-12-24,401874416,2026,1,San Diego State,UNLV,UNLV -3,UNLV,home,covers,0.5731,-3.0,0.0678,-3.0,7,8,-5.0,-5,51.5,0.6432,True,,,
+2026-12-24,401874416,2026,1,San Diego State,UNLV,San Diego State +5.5,San Diego State,away,covers,0.5071,5.5,0.0,-5.5,6,8,-5.0,+5,51.5,0.6432,True,,,
 2026-12-26,401874417,2026,1,Virginia,Northwestern,Northwestern -2.5,Northwestern,home,covers,0.5236,-2.5,0.0,-2.5,8,8,-2.5,-2.5,46.0,0.5631,True,,,
-2026-12-26,401874418,2026,1,James Madison,Pittsburgh,James Madison -4.5,James Madison,away,covers,0.5004,-4.5,0.0,4.5,5,8,5.0,-5,55.5,0.3394,True,,,
-2026-12-26,401874419,2026,1,Illinois,North Carolina,Illinois +6.5,Illinois,away,covers,0.5579,6.5,0.0,-6.5,8,8,-4.0,+4,47.0,0.6109,True,,,
+2026-12-26,401874418,2026,1,James Madison,Pittsburgh,Pittsburgh +5,Pittsburgh,home,covers,0.5096,5.0,0.0197,5.0,4,8,5.0,+5,55.5,0.3394,True,,,
+2026-12-26,401874419,2026,1,Illinois,North Carolina,Illinois +6.5,Illinois,away,covers,0.5579,6.5,0.0,-6.5,6,8,-4.0,+4,47.0,0.6109,True,,,
 2026-12-26,401874420,2026,1,Marshall,Central Michigan,Central Michigan +3.5,Central Michigan,home,covers,0.6738,3.5,0.0,3.5,8,8,-2.5,-2.5,46.5,0.5691,True,,,
-2026-12-26,401874422,2026,1,Minnesota,UCF,Minnesota +3,Minnesota,away,covers,0.5109,3.0,0.0645,-3.0,6,8,-2.5,+2.5,49.5,0.5617,True,,,
-2026-12-28,401874423,2026,1,Army,Virginia Tech,Virginia Tech -2,Virginia Tech,home,covers,0.5725,-2.0,0.0152,-2.0,3,8,-5.5,-5.5,50.5,0.5956,True,,,
-2026-12-28,401915453,2026,1,Duke,Arizona,Arizona -5.5,Arizona,home,covers,0.557,-5.5,0.0,-5.5,4,8,-8.0,-8,53.5,0.7048,True,,,
-2026-12-29,401874424,2026,1,East Carolina,South Carolina,South Carolina -14.5,South Carolina,home,covers,0.5901,-14.5,0.0,-14.5,4,8,-17.0,-17,45.0,0.8444,True,,,
-2026-12-29,401874425,2026,1,Oklahoma State,Clemson,Oklahoma State +2.5,Oklahoma State,away,covers,0.5678,2.5,0.0,-2.5,8,8,1.0,-1,53.5,0.4714,True,,,
-2026-12-29,401874426,2026,1,Houston,Oregon,Oregon -3.5,Oregon,home,covers,0.6603,-3.5,0.0,-3.5,5,8,-10.5,-10.5,55.0,0.7515,True,,,
-2026-12-30,401874299,2026,1,Miami,Utah,Utah +1.5,Utah,home,covers,0.5621,1.5,0.0,1.5,5,7,-2.0,-2,59.5,0.5393,True,,,
+2026-12-26,401874422,2026,1,Minnesota,UCF,Minnesota +3.5,Minnesota,away,covers,0.5424,3.5,0.0,-3.5,4,8,-2.5,+2.5,49.5,0.5617,True,,,
+2026-12-28,401874423,2026,1,Army,Virginia Tech,Virginia Tech -1.5,Virginia Tech,home,covers,0.5789,-1.5,0.0,-1.5,4,8,-5.5,-5.5,50.5,0.5956,True,,,
+2026-12-28,401915453,2026,1,Duke,Arizona,Arizona -5.5,Arizona,home,covers,0.557,-5.5,0.0,-5.5,6,8,-8.0,-8,53.5,0.7048,True,,,
+2026-12-29,401874424,2026,1,East Carolina,South Carolina,South Carolina -15.5,South Carolina,home,covers,0.577,-15.5,0.0,-15.5,4,8,-17.0,-17,45.0,0.8444,True,,,
+2026-12-29,401874425,2026,1,Oklahoma State,Clemson,Oklahoma State +2.5,Oklahoma State,away,covers,0.5678,2.5,0.0,-2.5,7,8,1.0,-1,53.5,0.4714,True,,,
+2026-12-29,401874426,2026,1,Houston,Oregon,Oregon -3,Oregon,home,covers,0.7006,-3.0,0.0575,-3.0,7,8,-10.5,-10.5,55.0,0.7515,True,,,
+2026-12-30,401874299,2026,1,Miami,Utah,Utah +1,Utah,home,covers,0.5519,1.0,0.0228,1.0,4,7,-2.0,-2,59.5,0.5393,True,,,
 2026-12-30,401874427,2026,1,Louisville,Auburn,Louisville +7.5,Louisville,away,covers,0.7073,7.5,0.0,-7.5,7,8,-0.5,+0.5,53.0,0.508,True,,,
 2026-12-30,401874428,2026,1,Penn State,Kentucky,Penn State +3,Penn State,away,covers,0.6561,3.0,0.0606,-3.0,6,8,3.0,-3,48.0,0.4222,True,,,

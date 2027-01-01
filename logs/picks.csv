@@ -788,10 +788,10 @@ date,game_id,season,week,away,home,pick,pick_team,pick_side,pick_claim,pick_prob
 2026-12-31,401874396,2026,1,SMU,UCLA,SMU +9.5,SMU,away,covers,0.6973,9.5,0.0,-9.5,7,8,-2.0,+2,50.5,0.5543,True,30.0,loss,no cover
 2026-12-31,401874429,2026,1,Florida,Nebraska,Nebraska +2.5,Nebraska,home,covers,0.6046,2.5,0.0,2.5,8,8,-2.5,-2.5,47.0,0.5627,True,4.0,win,cover
 2026-12-31,401874430,2026,1,USC,Ole Miss,USC +3.5,USC,away,covers,0.552,3.5,0.0,-3.5,6,7,-2.0,+2,58.5,0.5487,True,11.0,loss,no cover
-2026-12-31,401874431,2026,1,Baylor,Missouri,Missouri -3.5,Missouri,home,covers,0.5606,-3.5,0.0,-3.5,7,8,-6.5,-6.5,50.0,0.6667,True,,,
-2027-01-01,401874320,2026,1,Iowa,Notre Dame,Iowa +10.5,Iowa,away,covers,0.6217,10.5,0.0,-10.5,4,8,-6.5,+6.5,47.0,0.6449,True,,,
-2027-01-01,401874321,2026,1,Texas,Wake Forest,Wake Forest +3.5,Wake Forest,home,covers,0.7139,3.5,0.0,3.5,8,8,-5.0,-5,52.0,0.6111,True,,,
+2026-12-31,401874431,2026,1,Baylor,Missouri,Missouri -3.5,Missouri,home,covers,0.5606,-3.5,0.0,-3.5,7,8,-6.5,-6.5,50.0,0.6667,True,3.0,loss,no cover
+2027-01-01,401874320,2026,1,Iowa,Notre Dame,Iowa +10.5,Iowa,away,covers,0.6217,10.5,0.0,-10.5,4,8,-6.5,+6.5,47.0,0.6449,True,13.0,loss,no cover
 2027-01-01,401874342,2026,1,BYU,Georgia,BYU +17.5,BYU,away,covers,0.5509,17.5,0.0,-17.5,7,8,-14.5,+14.5,50.0,0.8096,True,,,
-2027-01-02,401874395,2026,1,Iowa State,LSU,LSU -7,LSU,home,covers,0.548,-7.0,0.0578,-7.0,6,8,-9.5,-9.5,51.0,0.7317,True,,,
-2027-01-02,401874432,2026,1,Oklahoma,Wisconsin,Oklahoma -2,Oklahoma,away,covers,0.514,-2.0,0.0208,2.0,5,8,1.5,-1.5,37.0,0.4523,True,,,
-2027-01-02,401874433,2026,1,Memphis,Louisiana Tech,Louisiana Tech +10.5,Louisiana Tech,home,covers,0.76,10.5,0.0,10.5,6,8,1.0,+1,59.5,0.4741,True,,,
+2027-01-02,401874321,2026,1,Texas,Wake Forest,Wake Forest +3,Wake Forest,home,covers,0.6952,3.0,0.062,3.0,5,8,-5.0,-5,52.0,0.6119,True,,,
+2027-01-02,401874395,2026,1,Iowa State,LSU,LSU -7,LSU,home,covers,0.548,-7.0,0.0578,-7.0,7,8,-9.5,-9.5,51.0,0.7317,True,,,
+2027-01-02,401874432,2026,1,Oklahoma,Wisconsin,Oklahoma -2,Oklahoma,away,covers,0.514,-2.0,0.0208,2.0,4,8,1.5,-1.5,37.0,0.4523,True,,,
+2027-01-02,401874433,2026,1,Memphis,Louisiana Tech,Louisiana Tech +11.5,Louisiana Tech,home,covers,0.7745,11.5,0.0,11.5,8,8,1.0,+1,59.5,0.4741,True,,,
